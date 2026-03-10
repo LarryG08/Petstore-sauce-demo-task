@@ -1,0 +1,55 @@
+# =========================
+# Node.js dependencies
+# =========================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# =========================
+# Playwright artifacts
+# =========================
+# Test results & reports
+test-results/
+playwright-report/
+allure-report/
+
+# Browser cache, traces, screenshots, videos
+.playwright/
+screenshots/
+videos/
+trace/
+
+# =========================
+# Environment & secrets
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# TypeScript / build output
+# =========================
+dist/
+out/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# VS Code settings
+# =========================
+.vscode/
+
+# =========================
+# Optional: JetBrains / IntelliJ
+# =========================
+.idea/
